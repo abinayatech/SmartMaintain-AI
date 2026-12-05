@@ -28,19 +28,6 @@ It combines a machine learning pipeline, Flask backend, and interactive React da
 - **Fleet Ranking** – Analyze multiple machines using CSV uploads and rank them based on predicted risk.
 - **Work Order Generation** – Generate maintenance tasks with priority levels and estimated cost comparisons.
 
-## Application Modules
-
-The application includes the following modules:
-
-1. Dashboard
-2. Machine Prediction
-3. Explainable AI
-4. Maintenance Suggestions
-5. Prediction History
-6. What-If Simulator
-7. Fleet Ranking
-8. Work Orders
-
 ## Architecture
 
 ```text
