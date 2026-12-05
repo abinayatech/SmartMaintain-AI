@@ -4,3 +4,4 @@ frontend-react/node_modules/
 frontend-react/dist/
 frontend-react/.env
 __pycache__/
+backend/users.db
