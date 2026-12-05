@@ -165,10 +165,3 @@ http://localhost:5173
 - Cloud-based machine monitoring.
 - Automated maintenance alerts.
 
-## Dataset Reference
-
-AI4I 2020 Predictive Maintenance Dataset, UCI Machine Learning Repository.
-
-## License
-
-This project is intended for educational and research purposes. Refer to the repository's license file for usage and distribution terms.
