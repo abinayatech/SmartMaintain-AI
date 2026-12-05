@@ -1,0 +1,6 @@
+# SmartMaintain AI
+backend/history.db
+frontend-react/node_modules/
+frontend-react/dist/
+frontend-react/.env
+__pycache__/
