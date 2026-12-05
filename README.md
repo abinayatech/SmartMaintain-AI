@@ -54,8 +54,6 @@ It combines a machine learning pipeline, Flask backend, and interactive React da
 
 **AI4I 2020 Predictive Maintenance Dataset**
 
-Source: UCI Machine Learning Repository.
-
 The dataset contains 10,000 records representing industrial machine operating conditions.
 
 ### Input Features
